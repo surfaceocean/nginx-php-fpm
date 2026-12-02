@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "image": "docker.io/surfaceocean/nginx-php-fpm",
-  "generated_at": "2026-12-01T15:27:53Z",
+  "generated_at": "2026-12-02T14:33:29Z",
   "source": {
     "repository": "surfaceocean/nginx-php-fpm",
-    "commit": "bc592dcde930be81b38330bc2d0fb833220d3352",
-    "run_id": "46678409495",
+    "commit": "16895cf650071984a1af060187b4eb4ac12efa20",
+    "run_id": "46902956050",
     "run_attempt": "1"
   },
   "releases": {
@@ -17,7 +17,7 @@
         "docker.io/surfaceocean/nginx-php-fpm:php8.4",
         "docker.io/surfaceocean/nginx-php-fpm:8.4.28"
       ],
-      "digest": "sha256:2cd8c74897681ad5060d098951b49429679c17f57664d2f2735cea5abedc2adc",
+      "digest": "sha256:e24bd078758b1e173fe29b5987da38b9f3dbcb0af0461ef0271d0eaf5e578565",
       "platforms": {
         "linux/amd64": {
           "php": "8.4.28",
@@ -110,7 +110,7 @@
             "libzip-dev": "1.11.3-2",
             "zlib1g-dev": "1:1.3.dfsg+really1.3.1-1+deb13u1"
           },
-          "digest": "sha256:0e5732536ebfe2af01f41e81764dbf8c89238ad5f9dd0e5dfcee0444feec76d4"
+          "digest": "sha256:867cf739e603426786b7cebbdb6d453b3a15bfc452baad42b0199b051e9ad7e4"
         },
         "linux/arm64": {
           "php": "8.4.28",
@@ -203,7 +203,7 @@
             "libzip-dev": "1.11.3-2",
             "zlib1g-dev": "1:1.3.dfsg+really1.3.1-1+deb13u1"
           },
-          "digest": "sha256:03fabc576f96e490bc4a782c33536753e34e3c99a7296804cc560f399a8a422c"
+          "digest": "sha256:1da2002aa5e572d291af18f1748e1f93cddda88770fa4d4fc84f6fe7ec14fb4c"
         }
       }
     },
@@ -216,7 +216,7 @@
         "docker.io/surfaceocean/nginx-php-fpm:8.5.13",
         "docker.io/surfaceocean/nginx-php-fpm:latest"
       ],
-      "digest": "sha256:767b6e66346e8d0e7ed69ce1673289677b35fff12d98f3328be294eb6dc08c80",
+      "digest": "sha256:51bca6be731cfbecac6f37b91bc83ddeaf78ef0263b5301f30883c09eb09e405",
       "platforms": {
         "linux/amd64": {
           "php": "8.5.13",
@@ -311,7 +311,7 @@
             "libzip-dev": "1.11.3-2",
             "zlib1g-dev": "1:1.3.dfsg+really1.3.1-1+deb13u1"
           },
-          "digest": "sha256:313e4f2210165567c4a001eadd04b72301efa1a117657cdeddc66da2077e24cb"
+          "digest": "sha256:8918253df2569c440bd872bf2a58b8ec26f43505a35b2d944f81c6fb2bfc0707"
         },
         "linux/arm64": {
           "php": "8.5.13",
@@ -406,7 +406,7 @@
             "libzip-dev": "1.11.3-2",
             "zlib1g-dev": "1:1.3.dfsg+really1.3.1-1+deb13u1"
           },
-          "digest": "sha256:31489b9071192ba18d38e28cc1bbd161acd93fff88b7ae38bef705ce4606b85c"
+          "digest": "sha256:6b3afddfb612e443e7791f2e745d3784cda35f7787d90a260f301b861375ca7e"
         }
       }
     }
