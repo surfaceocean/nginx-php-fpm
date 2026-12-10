@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "image": "docker.io/surfaceocean/nginx-php-fpm",
-  "generated_at": "2026-12-09T15:28:16Z",
+  "generated_at": "2026-12-10T07:00:26Z",
   "source": {
     "repository": "surfaceocean/nginx-php-fpm",
-    "commit": "ad35cb509ee8b0bcc2f23bd969fe6a119e1b60ac",
-    "run_id": "48335595260",
+    "commit": "d11922f16e628e9237809f2b875225f5bd005cd3",
+    "run_id": "48491248480",
     "run_attempt": "1"
   },
   "releases": {
@@ -17,7 +17,7 @@
         "docker.io/surfaceocean/nginx-php-fpm:php8.4",
         "docker.io/surfaceocean/nginx-php-fpm:8.4.28"
       ],
-      "digest": "sha256:b626941519461c9e9fb2342cc606d8f13ad58e8946be613e5809834fc0f8f2ef",
+      "digest": "sha256:e741b325c0ce16b2b669b62f50db9d83da1e93dbec7cb8f7b390305d3bf2ea60",
       "platforms": {
         "linux/amd64": {
           "php": "8.4.28",
@@ -76,7 +76,7 @@
           },
           "tools": {
             "composer": "2.11.3",
-            "nginx": "1.31.10",
+            "nginx": "1.31.11",
             "node": "26.15.0",
             "npm": "11.21.3"
           },
@@ -98,7 +98,7 @@
             "libgmp-dev": "2:6.3.0+dfsg-3",
             "libicu-dev": "76.1-4",
             "libjpeg62-turbo-dev": "1:2.1.5-4",
-            "libmagickwand-dev": "8:7.1.1.43+dfsg1-1+deb13u14",
+            "libmagickwand-dev": "8:7.1.1.43+dfsg1-1+deb13u15",
             "libmemcached-dev": "1.1.4-1.1+b2",
             "libonig-dev": "6.9.9-1+b1",
             "libpng-dev": "1.6.48-1+deb13u6",
@@ -110,7 +110,7 @@
             "libzip-dev": "1.11.3-2",
             "zlib1g-dev": "1:1.3.dfsg+really1.3.1-1+deb13u1"
           },
-          "digest": "sha256:1b2a847d40e480a721dd07501ffbd4866fcec5c5bf356a3db5ab7a1e01485048"
+          "digest": "sha256:2ff62f09abdc08b13833bfd979b1bbdfb243d9395a4a63c3e8ec50a2db761059"
         },
         "linux/arm64": {
           "php": "8.4.28",
@@ -169,7 +169,7 @@
           },
           "tools": {
             "composer": "2.11.3",
-            "nginx": "1.31.10",
+            "nginx": "1.31.11",
             "node": "26.15.0",
             "npm": "11.21.3"
           },
@@ -191,7 +191,7 @@
             "libgmp-dev": "2:6.3.0+dfsg-3",
             "libicu-dev": "76.1-4",
             "libjpeg62-turbo-dev": "1:2.1.5-4",
-            "libmagickwand-dev": "8:7.1.1.43+dfsg1-1+deb13u14",
+            "libmagickwand-dev": "8:7.1.1.43+dfsg1-1+deb13u15",
             "libmemcached-dev": "1.1.4-1.1+b2",
             "libonig-dev": "6.9.9-1+b1",
             "libpng-dev": "1.6.48-1+deb13u6",
@@ -203,7 +203,7 @@
             "libzip-dev": "1.11.3-2",
             "zlib1g-dev": "1:1.3.dfsg+really1.3.1-1+deb13u1"
           },
-          "digest": "sha256:267876a970ea6e8cb4c4ddc28f1b05e317490ff1dd30b94dee708a840cba6f9e"
+          "digest": "sha256:fdb3843959b400dc0369b0e4ed965fed82a449edbd9b88d47190ed1d73e775a7"
         }
       }
     },
@@ -216,7 +216,7 @@
         "docker.io/surfaceocean/nginx-php-fpm:8.5.13",
         "docker.io/surfaceocean/nginx-php-fpm:latest"
       ],
-      "digest": "sha256:de7dd89239f8a8a57788f7926d141e37e3c7b52026eaff3620114914fcba1b13",
+      "digest": "sha256:d36a43f92ad5924bdcb6c3843a38e63018a76684c57513bd7af3f2efba7733ff",
       "platforms": {
         "linux/amd64": {
           "php": "8.5.13",
@@ -277,7 +277,7 @@
           },
           "tools": {
             "composer": "2.11.3",
-            "nginx": "1.31.10",
+            "nginx": "1.31.11",
             "node": "26.15.0",
             "npm": "11.21.3"
           },
@@ -299,7 +299,7 @@
             "libgmp-dev": "2:6.3.0+dfsg-3",
             "libicu-dev": "76.1-4",
             "libjpeg62-turbo-dev": "1:2.1.5-4",
-            "libmagickwand-dev": "8:7.1.1.43+dfsg1-1+deb13u14",
+            "libmagickwand-dev": "8:7.1.1.43+dfsg1-1+deb13u15",
             "libmemcached-dev": "1.1.4-1.1+b2",
             "libonig-dev": "6.9.9-1+b1",
             "libpng-dev": "1.6.48-1+deb13u6",
@@ -311,7 +311,7 @@
             "libzip-dev": "1.11.3-2",
             "zlib1g-dev": "1:1.3.dfsg+really1.3.1-1+deb13u1"
           },
-          "digest": "sha256:1f18128195679661ad52f364cb4f3d772d7f8f702da8e52f976571f597a6526a"
+          "digest": "sha256:cfb97c118858e5ef8071f032d826ed01e6f85cc539452e1c8b4d5c04b0e88208"
         },
         "linux/arm64": {
           "php": "8.5.13",
@@ -372,7 +372,7 @@
           },
           "tools": {
             "composer": "2.11.3",
-            "nginx": "1.31.10",
+            "nginx": "1.31.11",
             "node": "26.15.0",
             "npm": "11.21.3"
           },
@@ -394,7 +394,7 @@
             "libgmp-dev": "2:6.3.0+dfsg-3",
             "libicu-dev": "76.1-4",
             "libjpeg62-turbo-dev": "1:2.1.5-4",
-            "libmagickwand-dev": "8:7.1.1.43+dfsg1-1+deb13u14",
+            "libmagickwand-dev": "8:7.1.1.43+dfsg1-1+deb13u15",
             "libmemcached-dev": "1.1.4-1.1+b2",
             "libonig-dev": "6.9.9-1+b1",
             "libpng-dev": "1.6.48-1+deb13u6",
@@ -406,7 +406,7 @@
             "libzip-dev": "1.11.3-2",
             "zlib1g-dev": "1:1.3.dfsg+really1.3.1-1+deb13u1"
           },
-          "digest": "sha256:1a0387c9b00cbae88b502774f99244084ecc7b67abf346e72b99610b1c68da64"
+          "digest": "sha256:9caf757ccba521cbd835660e31715ecbc8f178d5eaead834340f831f609ca057"
         }
       }
     }
