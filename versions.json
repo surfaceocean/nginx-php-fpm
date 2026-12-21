@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "image": "docker.io/surfaceocean/nginx-php-fpm",
-  "generated_at": "2026-12-20T20:41:19Z",
+  "generated_at": "2026-12-21T04:26:44Z",
   "source": {
     "repository": "surfaceocean/nginx-php-fpm",
-    "commit": "36cec02f41f96cdbc88bbefd482dcb482439c6cb",
-    "run_id": "50676700141",
+    "commit": "560c982889b93ea9a8766afd95b1dad8b754b767",
+    "run_id": "50727439862",
     "run_attempt": "1"
   },
   "releases": {
@@ -17,7 +17,7 @@
         "docker.io/surfaceocean/nginx-php-fpm:php8.4",
         "docker.io/surfaceocean/nginx-php-fpm:8.4.29"
       ],
-      "digest": "sha256:66d9dcbd63923da9cf61cbea5134faf326b429eb8292f937a0627d02d0ee1a75",
+      "digest": "sha256:6ef08f32e35bbeeb264af8803f5a3f287db198787a75f008c8fb6e60ff601d48",
       "platforms": {
         "linux/amd64": {
           "php": "8.4.29",
@@ -56,7 +56,6 @@
             "Phar": "8.4.29",
             "posix": "8.4.29",
             "random": "8.4.29",
-            "rdkafka": "6.0.5",
             "readline": "8.4.29",
             "redis": "6.3.0",
             "Reflection": "8.4.29",
@@ -103,14 +102,13 @@
             "libonig-dev": "6.9.9-1+b1",
             "libpng-dev": "1.6.48-1+deb13u6",
             "libpq-dev": "17.12-0+deb13u1",
-            "librdkafka-dev": "2.8.0-1",
             "libsasl2-dev": "2.1.28+dfsg1-9",
             "libwebp-dev": "1.5.0-0.1",
             "libxml2-dev": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
             "libzip-dev": "1.11.3-2",
             "zlib1g-dev": "1:1.3.dfsg+really1.3.1-1+deb13u1"
           },
-          "digest": "sha256:9d113aeeb168fa7060f2e76b69d828eba9f4a665a3c3aaaecfa0944175618511"
+          "digest": "sha256:d134e6360011b752d6ad09b15f0f267c3867923d6666cd75417f202177da87f6"
         },
         "linux/arm64": {
           "php": "8.4.29",
@@ -149,7 +147,6 @@
             "Phar": "8.4.29",
             "posix": "8.4.29",
             "random": "8.4.29",
-            "rdkafka": "6.0.5",
             "readline": "8.4.29",
             "redis": "6.3.0",
             "Reflection": "8.4.29",
@@ -196,14 +193,13 @@
             "libonig-dev": "6.9.9-1+b1",
             "libpng-dev": "1.6.48-1+deb13u6",
             "libpq-dev": "17.12-0+deb13u1",
-            "librdkafka-dev": "2.8.0-1",
             "libsasl2-dev": "2.1.28+dfsg1-9",
             "libwebp-dev": "1.5.0-0.1",
             "libxml2-dev": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
             "libzip-dev": "1.11.3-2",
             "zlib1g-dev": "1:1.3.dfsg+really1.3.1-1+deb13u1"
           },
-          "digest": "sha256:f80e61f3797afecccee42e8685767b705b321ad0fb002056463f2a500c6202eb"
+          "digest": "sha256:f198edb201571cf2ad4acbfe9279bc234b2c8089105a4163eac38d150963295c"
         }
       }
     },
@@ -216,7 +212,7 @@
         "docker.io/surfaceocean/nginx-php-fpm:8.5.14",
         "docker.io/surfaceocean/nginx-php-fpm:latest"
       ],
-      "digest": "sha256:15141d45a8205f4cf6cf1bac78af6010f986291c5845ba83a6e46a32651baa02",
+      "digest": "sha256:013d3b304d6ff9eeffe58f26e79a7f27e02dc926e31dde1401605d56cea49c24",
       "platforms": {
         "linux/amd64": {
           "php": "8.5.14",
@@ -256,7 +252,6 @@
             "Phar": "8.5.14",
             "posix": "8.5.14",
             "random": "8.5.14",
-            "rdkafka": "6.0.5",
             "readline": "8.5.14",
             "redis": "6.3.0",
             "Reflection": "8.5.14",
@@ -304,14 +299,13 @@
             "libonig-dev": "6.9.9-1+b1",
             "libpng-dev": "1.6.48-1+deb13u6",
             "libpq-dev": "17.12-0+deb13u1",
-            "librdkafka-dev": "2.8.0-1",
             "libsasl2-dev": "2.1.28+dfsg1-9",
             "libwebp-dev": "1.5.0-0.1",
             "libxml2-dev": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
             "libzip-dev": "1.11.3-2",
             "zlib1g-dev": "1:1.3.dfsg+really1.3.1-1+deb13u1"
           },
-          "digest": "sha256:73cd645327c308ae048e54dad4b2fffc293213cd48a7a2109663ffc0339ead2a"
+          "digest": "sha256:73d599d98a8a31b980ffb959a1c05c46bf263ce1b2aa7a0d88c0f595db4a8593"
         },
         "linux/arm64": {
           "php": "8.5.14",
@@ -351,7 +345,6 @@
             "Phar": "8.5.14",
             "posix": "8.5.14",
             "random": "8.5.14",
-            "rdkafka": "6.0.5",
             "readline": "8.5.14",
             "redis": "6.3.0",
             "Reflection": "8.5.14",
@@ -399,14 +392,13 @@
             "libonig-dev": "6.9.9-1+b1",
             "libpng-dev": "1.6.48-1+deb13u6",
             "libpq-dev": "17.12-0+deb13u1",
-            "librdkafka-dev": "2.8.0-1",
             "libsasl2-dev": "2.1.28+dfsg1-9",
             "libwebp-dev": "1.5.0-0.1",
             "libxml2-dev": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
             "libzip-dev": "1.11.3-2",
             "zlib1g-dev": "1:1.3.dfsg+really1.3.1-1+deb13u1"
           },
-          "digest": "sha256:49b193cd81ead47d9b60d92043d9f063b45de63d28f2516f61e9461ae51d2c54"
+          "digest": "sha256:548eb7365840f8615a48a454fac98f1d181514c7c4bda542a2a6c6023c58bd43"
         }
       }
     }
