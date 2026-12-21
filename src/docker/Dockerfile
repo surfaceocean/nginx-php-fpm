@@ -40,7 +40,6 @@ RUN set -eux; \
         libonig-dev \
         libpng-dev \
         libpq-dev \
-        librdkafka-dev \
         libsasl2-dev \
         libtool \
         libwebp-dev \
@@ -119,10 +118,10 @@ RUN set -eux; \
             sleep "$((retries * 10))"; \
         done; \
     }; \
-    for package in apcu/apcu imagick/imagick php-memcached/php-memcached phpredis/phpredis rdkafka/rdkafka; do \
+    for package in apcu/apcu imagick/imagick php-memcached/php-memcached phpredis/phpredis; do \
         retry pie install --no-interaction --no-cache --skip-enable-extension "$package" </dev/null; \
     done; \
-    docker-php-ext-enable apcu imagick memcached redis rdkafka
+    docker-php-ext-enable apcu imagick memcached redis
 
 COPY --from=composer:2 /usr/bin/composer /usr/local/bin/composer
 COPY src/build-versions.php /usr/local/bin/build-versions.php

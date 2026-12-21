@@ -45,7 +45,7 @@ try {
     $required = [
         'apcu', 'bcmath', 'bz2', 'exif', 'gd', 'gmp', 'imagick', 'intl',
         'mbstring', 'memcached', 'mysqli', 'mysqlnd', 'pcntl', 'pdo_mysql',
-        'pdo_pgsql', 'rdkafka', 'redis', 'sysvsem', 'zip', 'Zend OPcache',
+        'pdo_pgsql', 'redis', 'sysvsem', 'zip', 'Zend OPcache',
     ];
     foreach ($required as $name) {
         if (!extension_loaded($name)) {
@@ -83,7 +83,7 @@ try {
     $packages = [
         'libbz2-dev', 'libfreetype-dev', 'libgmp-dev', 'libicu-dev',
         'libjpeg62-turbo-dev', 'libmagickwand-dev', 'libmemcached-dev',
-        'libonig-dev', 'libpng-dev', 'libpq-dev', 'librdkafka-dev',
+        'libonig-dev', 'libpng-dev', 'libpq-dev',
         'libsasl2-dev', 'libwebp-dev', 'libxml2-dev', 'libzip-dev', 'zlib1g-dev',
     ];
     $nativePackages = [];

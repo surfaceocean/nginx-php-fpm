@@ -51,7 +51,7 @@ try {
     unlink($configFixture);
 }
 $required = ['mysqli', 'mysqlnd', 'pdo_mysql', 'apcu', 'sysvsem', 'gmp',
-    'imagick', 'bz2', 'redis', 'pdo_pgsql', 'rdkafka', 'memcached', 'zip',
+    'imagick', 'bz2', 'redis', 'pdo_pgsql', 'memcached', 'zip',
     'mbstring', 'exif', 'pcntl', 'bcmath', 'gd', 'intl', 'Zend OPcache'];
 foreach ($required as $extension) {
     check(extension_loaded($extension), 'Missing extension: ' . $extension);
@@ -82,7 +82,6 @@ check($decoded !== false && imagesx($decoded) === 3 && imagesy($decoded) === 2, 
 unset($decoded, $gd);
 check(new Redis() instanceof Redis, 'Redis initialization failed');
 check(new Memcached() instanceof Memcached, 'Memcached initialization failed');
-check(new RdKafka\Conf() instanceof RdKafka\Conf, 'Rdkafka initialization failed');
 $inventory = json_decode(file_get_contents('/usr/local/share/build-versions.json'), true, 512, JSON_THROW_ON_ERROR);
 $freeTypeVersion = shell_exec("dpkg-query -W -f='\${Version}' libfreetype-dev");
 check(is_string($freeTypeVersion) && trim($freeTypeVersion) !== '', 'Installed FreeType version missing');

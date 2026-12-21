@@ -20,7 +20,7 @@ IMAGE = "docker.io/surfaceocean/nginx-php-fpm"
 REQUIRED_EXTENSIONS = {
     "apcu", "bcmath", "bz2", "exif", "gd", "gmp", "imagick", "intl",
     "mbstring", "memcached", "mysqli", "mysqlnd", "opcache", "pcntl",
-    "pdo", "pdo_mysql", "pdo_pgsql", "rdkafka", "redis", "sysvsem", "zip",
+    "pdo", "pdo_mysql", "pdo_pgsql", "redis", "sysvsem", "zip",
 }
 
 

@@ -9,10 +9,10 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
-EXTENSIONS = ("apcu", "imagick", "memcached", "redis", "rdkafka")
+EXTENSIONS = ("apcu", "imagick", "memcached", "redis")
 PACKAGES = (
     "apcu/apcu", "imagick/imagick", "php-memcached/php-memcached",
-    "phpredis/phpredis", "rdkafka/rdkafka",
+    "phpredis/phpredis",
 )
 MAX_RETRIES = 10
 RETRY_DELAYS = [str(retry * 10) for retry in range(1, MAX_RETRIES + 1)]
@@ -123,18 +123,18 @@ fi
         self.assertEqual(logs["ENABLE_CALLS"], [])
 
     def test_extension_retries_preserve_previously_installed_extensions(self):
-        result, logs = self.run_pie(COMMANDS[3], failures=MAX_RETRIES)
+        result, logs = self.run_pie(COMMANDS[2], failures=MAX_RETRIES)
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(
-            logs["PIE_CALLS"], COMMANDS[:3] + [COMMANDS[3]] * (MAX_RETRIES + 1) + COMMANDS[4:]
+            logs["PIE_CALLS"], COMMANDS[:2] + [COMMANDS[2]] * (MAX_RETRIES + 1) + COMMANDS[3:]
         )
         self.assertEqual(logs["SLEEP_CALLS"], RETRY_DELAYS)
         self.assert_enabled(logs)
 
     def test_extension_failure_stops_before_later_install_and_enable(self):
-        result, logs = self.run_pie(COMMANDS[3], failures=99)
+        result, logs = self.run_pie(COMMANDS[2], failures=99)
         self.assertEqual(result.returncode, 42, result.stderr)
-        self.assertEqual(logs["PIE_CALLS"], COMMANDS[:3] + [COMMANDS[3]] * (MAX_RETRIES + 1))
+        self.assertEqual(logs["PIE_CALLS"], COMMANDS[:2] + [COMMANDS[2]] * (MAX_RETRIES + 1))
         self.assertEqual(logs["SLEEP_CALLS"], RETRY_DELAYS)
         self.assertEqual(logs["ENABLE_CALLS"], [])
 

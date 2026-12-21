@@ -28,9 +28,9 @@ Supported PHP series are defined only in [`php-versions.json`](php-versions.json
 - PHP-FPM, ImageMagick, Supervisord, Cron, Composer and PIE.
 - Node.js and its bundled npm from the [NodeSource LTS channel](https://github.com/nodesource/distributions/blob/master/scripts/deb/setup_lts.x). Each fresh build follows the LTS major version selected by NodeSource; actual installed versions are recorded in `versions.json`.
 - Administration tools: `sudo` and `apt-utils`.
-- PHP extensions: `mysqli`, `mysqlnd`, `pdo_mysql`, `pdo_pgsql`, `apcu`, `sysvsem`, `gmp`, `imagick`, `bz2`, `redis`, `rdkafka`, `memcached`, `zip`, `mbstring`, `exif`, `pcntl`, `bcmath`, `gd` (FreeType, JPEG, PNG and WebP), `intl` and OPcache, alongside the extensions provided by the official PHP image.
+- PHP extensions: `mysqli`, `mysqlnd`, `pdo_mysql`, `pdo_pgsql`, `apcu`, `sysvsem`, `gmp`, `imagick`, `bz2`, `redis`, `memcached`, `zip`, `mbstring`, `exif`, `pcntl`, `bcmath`, `gd` (FreeType, JPEG, PNG and WebP), `intl` and OPcache, alongside the extensions provided by the official PHP image.
 - MySQL extensions use the base image's built-in `mysqlnd` driver. OPcache is compiled only when it is not already included in the base image.
-- External extensions (`apcu`, `imagick`, `memcached`, `redis` and `rdkafka`) are compiled from the latest compatible stable releases using [PIE](https://github.com/php/pie) during each fresh build. The official `ghcr.io/php/pie:bin` image supplies the installer. PHP's bundled extensions continue to use `docker-php-ext-install`. Exact installed versions are recorded after building.
+- External extensions (`apcu`, `imagick`, `memcached` and `redis`) are compiled from the latest compatible stable releases using [PIE](https://github.com/php/pie) during each fresh build. The official `ghcr.io/php/pie:bin` image supplies the installer. PHP's bundled extensions continue to use `docker-php-ext-install`. Exact installed versions are recorded after building.
 
 
 ## Automated builds and version inventory
