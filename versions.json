@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "image": "docker.io/surfaceocean/nginx-php-fpm",
-  "generated_at": "2026-12-22T15:28:34Z",
+  "generated_at": "2026-12-22T22:10:37Z",
   "source": {
     "repository": "surfaceocean/nginx-php-fpm",
-    "commit": "c80ccab3036bac1ac3b288dd3e3d899836ad9b72",
-    "run_id": "51094773231",
+    "commit": "62b235383e8f8ae26b652267528814c3f4312a15",
+    "run_id": "51181743609",
     "run_attempt": "1"
   },
   "releases": {
@@ -17,7 +17,7 @@
         "docker.io/surfaceocean/nginx-php-fpm:php8.4",
         "docker.io/surfaceocean/nginx-php-fpm:8.4.29"
       ],
-      "digest": "sha256:0f35c42feea4e650ad220f4537e49293e46e4890e81911bfde7978d1368267e0",
+      "digest": "sha256:35c2b8e1b009244076c9d9fa9b894a4eca6d0f6cb4cf3c97ed20fdc7b3e05c9a",
       "platforms": {
         "linux/amd64": {
           "php": "8.4.29",
@@ -57,7 +57,7 @@
             "posix": "8.4.29",
             "random": "8.4.29",
             "readline": "8.4.29",
-            "redis": "6.3.0",
+            "redis": "6.4.0",
             "Reflection": "8.4.29",
             "session": "8.4.29",
             "SimpleXML": "8.4.29",
@@ -108,7 +108,7 @@
             "libzip-dev": "1.11.3-2",
             "zlib1g-dev": "1:1.3.dfsg+really1.3.1-1+deb13u1"
           },
-          "digest": "sha256:bd99563b97cee6fa3511a2c4c77105c8cba5b3d1c4a65334245ed3f9aa7db744"
+          "digest": "sha256:b183e49ff6357b4a24729765402af5d0759a2b75f2d846ef2ee8fe9538a3bff0"
         },
         "linux/arm64": {
           "php": "8.4.29",
@@ -148,7 +148,7 @@
             "posix": "8.4.29",
             "random": "8.4.29",
             "readline": "8.4.29",
-            "redis": "6.3.0",
+            "redis": "6.4.0",
             "Reflection": "8.4.29",
             "session": "8.4.29",
             "SimpleXML": "8.4.29",
@@ -199,7 +199,7 @@
             "libzip-dev": "1.11.3-2",
             "zlib1g-dev": "1:1.3.dfsg+really1.3.1-1+deb13u1"
           },
-          "digest": "sha256:93e380574776171fdc6ba4f2a0bd486703eb30cd332bc37ab2c004a5d9cd0a35"
+          "digest": "sha256:8a3a5b41bbd829b44d68176f4e0ed508f63e0059b0bd24f9849b1282121f52de"
         }
       }
     },
@@ -212,7 +212,7 @@
         "docker.io/surfaceocean/nginx-php-fpm:8.5.14",
         "docker.io/surfaceocean/nginx-php-fpm:latest"
       ],
-      "digest": "sha256:efe0a92c1239f39450fec7f601c5593be803e935337a9d375b99e279171e41d7",
+      "digest": "sha256:dcdeddc2279fa366d9d354819d323def5f9895c283cd532eda6c884f248a8775",
       "platforms": {
         "linux/amd64": {
           "php": "8.5.14",
@@ -253,7 +253,7 @@
             "posix": "8.5.14",
             "random": "8.5.14",
             "readline": "8.5.14",
-            "redis": "6.3.0",
+            "redis": "6.4.0",
             "Reflection": "8.5.14",
             "session": "8.5.14",
             "SimpleXML": "8.5.14",
@@ -305,7 +305,7 @@
             "libzip-dev": "1.11.3-2",
             "zlib1g-dev": "1:1.3.dfsg+really1.3.1-1+deb13u1"
           },
-          "digest": "sha256:044bcf580cb40128a780dd1c2c359eca098f85a5a55f0ee773d6396c8d5ae3bd"
+          "digest": "sha256:7c3bd4cb4fc5e293d6d8a87b0cd561c3285296ced08971484f71927dcbff3944"
         },
         "linux/arm64": {
           "php": "8.5.14",
@@ -346,7 +346,7 @@
             "posix": "8.5.14",
             "random": "8.5.14",
             "readline": "8.5.14",
-            "redis": "6.3.0",
+            "redis": "6.4.0",
             "Reflection": "8.5.14",
             "session": "8.5.14",
             "SimpleXML": "8.5.14",
@@ -398,7 +398,7 @@
             "libzip-dev": "1.11.3-2",
             "zlib1g-dev": "1:1.3.dfsg+really1.3.1-1+deb13u1"
           },
-          "digest": "sha256:449ad210d3c50356ae276f8d0cd8dedcb738d186db8a6c52560a1711aa5071b0"
+          "digest": "sha256:73482344d21714768227dbf549e5b579f31533243c11d118d726a75e7b8bdc43"
         }
       }
     }
