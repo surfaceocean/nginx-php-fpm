@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "image": "docker.io/surfaceocean/nginx-php-fpm",
-  "generated_at": "2026-12-30T15:30:59Z",
+  "generated_at": "2026-12-30T22:52:48Z",
   "source": {
     "repository": "surfaceocean/nginx-php-fpm",
-    "commit": "e904505e67695ae49e750b887199edada494a0b1",
-    "run_id": "52779934160",
+    "commit": "81079e2d0c5fa31856a1660cec199b24eb5161b4",
+    "run_id": "52856003691",
     "run_attempt": "1"
   },
   "releases": {
@@ -17,7 +17,7 @@
         "docker.io/surfaceocean/nginx-php-fpm:php8.4",
         "docker.io/surfaceocean/nginx-php-fpm:8.4.29"
       ],
-      "digest": "sha256:f1b5d61550098f57b13135a6c0872a70e7bd150012557c6a01cf2ee6fc577a35",
+      "digest": "sha256:b530801e0faddb7a2714c05497a4d14922c725bcdc1c7afdf828faa59d27d3ef",
       "platforms": {
         "linux/amd64": {
           "php": "8.4.29",
@@ -97,7 +97,7 @@
             "libgmp-dev": "2:6.3.0+dfsg-3",
             "libicu-dev": "76.1-4",
             "libjpeg62-turbo-dev": "1:2.1.5-4",
-            "libmagickwand-dev": "8:7.1.1.43+dfsg1-1+deb13u15",
+            "libmagickwand-dev": "8:7.1.1.43+dfsg1-1+deb13u16",
             "libmemcached-dev": "1.1.4-1.1+b2",
             "libonig-dev": "6.9.9-1+b1",
             "libpng-dev": "1.6.48-1+deb13u6",
@@ -108,7 +108,7 @@
             "libzip-dev": "1.11.3-2",
             "zlib1g-dev": "1:1.3.dfsg+really1.3.1-1+deb13u1"
           },
-          "digest": "sha256:b7fc08ab373e008a850b6b2c3fcdedef99d5e01785e2535ac1f8afb1a48f85d6"
+          "digest": "sha256:49b68884da90137ac8153e75d235d21cd8f13ee4f3c0866d72cf350be8268a86"
         },
         "linux/arm64": {
           "php": "8.4.29",
@@ -188,7 +188,7 @@
             "libgmp-dev": "2:6.3.0+dfsg-3",
             "libicu-dev": "76.1-4",
             "libjpeg62-turbo-dev": "1:2.1.5-4",
-            "libmagickwand-dev": "8:7.1.1.43+dfsg1-1+deb13u15",
+            "libmagickwand-dev": "8:7.1.1.43+dfsg1-1+deb13u16",
             "libmemcached-dev": "1.1.4-1.1+b2",
             "libonig-dev": "6.9.9-1+b1",
             "libpng-dev": "1.6.48-1+deb13u6",
@@ -199,7 +199,7 @@
             "libzip-dev": "1.11.3-2",
             "zlib1g-dev": "1:1.3.dfsg+really1.3.1-1+deb13u1"
           },
-          "digest": "sha256:b81f6f43c1d5057069e9e4bd571eb0161d21e989bcf812d7757929487db1f301"
+          "digest": "sha256:7dccea3ba119f6e5b9a76afef32cf01806ebdd9022f140bfec2fa1beab7030a8"
         }
       }
     },
@@ -212,7 +212,7 @@
         "docker.io/surfaceocean/nginx-php-fpm:8.5.14",
         "docker.io/surfaceocean/nginx-php-fpm:latest"
       ],
-      "digest": "sha256:457dd030107ad5ce9955f9456aef66ba981e0a5caf2a89b1a05030f5d19d8ef7",
+      "digest": "sha256:91da58d8804fd5367a53e738c79cd3cf66935e46af2d42ad98f30d1f30ca1d6d",
       "platforms": {
         "linux/amd64": {
           "php": "8.5.14",
@@ -294,7 +294,7 @@
             "libgmp-dev": "2:6.3.0+dfsg-3",
             "libicu-dev": "76.1-4",
             "libjpeg62-turbo-dev": "1:2.1.5-4",
-            "libmagickwand-dev": "8:7.1.1.43+dfsg1-1+deb13u15",
+            "libmagickwand-dev": "8:7.1.1.43+dfsg1-1+deb13u16",
             "libmemcached-dev": "1.1.4-1.1+b2",
             "libonig-dev": "6.9.9-1+b1",
             "libpng-dev": "1.6.48-1+deb13u6",
@@ -305,7 +305,7 @@
             "libzip-dev": "1.11.3-2",
             "zlib1g-dev": "1:1.3.dfsg+really1.3.1-1+deb13u1"
           },
-          "digest": "sha256:dc0b48795badfcfe5de746b02119501cf60c8dfdd60a730afbb785211ac405a2"
+          "digest": "sha256:c74560c523f135e6a85771f9a179c80487d3fc896c5b1de931f2086859a4aaa2"
         },
         "linux/arm64": {
           "php": "8.5.14",
@@ -387,7 +387,7 @@
             "libgmp-dev": "2:6.3.0+dfsg-3",
             "libicu-dev": "76.1-4",
             "libjpeg62-turbo-dev": "1:2.1.5-4",
-            "libmagickwand-dev": "8:7.1.1.43+dfsg1-1+deb13u15",
+            "libmagickwand-dev": "8:7.1.1.43+dfsg1-1+deb13u16",
             "libmemcached-dev": "1.1.4-1.1+b2",
             "libonig-dev": "6.9.9-1+b1",
             "libpng-dev": "1.6.48-1+deb13u6",
@@ -398,7 +398,7 @@
             "libzip-dev": "1.11.3-2",
             "zlib1g-dev": "1:1.3.dfsg+really1.3.1-1+deb13u1"
           },
-          "digest": "sha256:a09f42e4d2278167d7805867ec689a91502fe204f030e35771497c2a0905759e"
+          "digest": "sha256:d4180fc6d861bb4aea9d728a37b7d8be5ea30293a462ab95e2c53586f82ab2e8"
         }
       }
     }
